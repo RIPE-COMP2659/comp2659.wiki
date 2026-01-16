@@ -85,3 +85,11 @@ git pull origin development
 ```bash
 git push origin <my-branch-name>
 ```
+
+### Typical Workflow ### 
+1. Assign yourself an issue or get an issue assigned to you
+2. [Create a branch of the issue name](#creating-and-switching-to-a-new-branch)
+3. [Make changes and stage them](#staging-files-for-commit)
+4. [Add them as commits](#creating-a-commit)
+5. [Push your branch up to the remote](#push-your-changes-to-the-remote)
+6. Create a pull request
