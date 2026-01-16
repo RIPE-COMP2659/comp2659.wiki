@@ -72,7 +72,7 @@ git checkout <branch-name>
 git switch <branch-name>
 ```
 
-### Update Your Local Branch With Latest Changes **
+### Update Your Local Branch With Latest Changes ###
 ```bash
 # Make sure you're on the correct branch
 git checkout development
@@ -81,7 +81,7 @@ git checkout development
 git pull origin development
 ```
 
-### Push Your Changes to The Remote **
+### Push Your Changes to The Remote ###
 ```bash
 git push origin <my-branch-name>
 ```
