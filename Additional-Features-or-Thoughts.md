@@ -2,5 +2,5 @@
 
 This is a page to mark down any thoughts surrounding additional features, or functionality as they are fleshed out. It's a rough draft safe space meant for ideas not yet formalized enough to put into an actionable issue.
 
-## Example Thought ##
-This is where I would describe something that I would like to add.
+## Velocity / Acceleration Values ##
+Velocity / Acceleration values should be used as pixel values. In other situations you wouldn't want your physics to be tied to your screen resolution, but because we're developing for a fixed screen size, we can get away with it. This will keep the entire game constant. It might lead to some of the physics requiring a bit more fine-tuning, but overall should(?) make things easier.
