@@ -23,5 +23,6 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
     - Due dates preferred?
 - Review .gitignore if the group would like
 - Review unit testing and coverage
+- Communication standards, specifically timing
 
 ### Outcomes ###
