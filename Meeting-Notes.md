@@ -12,6 +12,7 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
     - https://github.com/PkHutch/comp2659/issues/10
     - https://github.com/PkHutch/comp2659/issues/11
 - Review specification document and add comments as desired: https://docs.google.com/document/d/1sgGgx19n0Oh4ml2uCEyvfwX6mpvj2tBK_8uIYWLluds/edit?tab=t.0#heading=h.bpwkm5lk5uf5
+- Raise any questions of agenda items to be added
 
 ### Agenda ###
 ### Outcomes ###
