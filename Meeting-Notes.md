@@ -5,6 +5,14 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 
 ## January 16 2026: Mock Release, Specifications, and Workflow ##
 ### Prerequisite Information and Work ###
+- To be completed:
+    - https://github.com/PkHutch/comp2659/issues/25
+    - https://github.com/PkHutch/comp2659/issues/23
+    - https://github.com/PkHutch/comp2659/issues/22
+    - https://github.com/PkHutch/comp2659/issues/10
+    - https://github.com/PkHutch/comp2659/issues/11
+- Review specification document and add comments as desired: https://docs.google.com/document/d/1sgGgx19n0Oh4ml2uCEyvfwX6mpvj2tBK_8uIYWLluds/edit?tab=t.0#heading=h.bpwkm5lk5uf5
+
 ### Agenda ###
 ### Outcomes ###
 
