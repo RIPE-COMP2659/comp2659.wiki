@@ -19,6 +19,7 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 - Schedule next specification review, ideally for the following day (Wednesday) but potentially for Thursday if things are too tight
 - Perform a mock release with the current development branch
 - Double check workflow and task assignment alignment
+    - Due dates preferred?
 - Review .gitignore if the group would like
 - Review unit testing and coverage
 
