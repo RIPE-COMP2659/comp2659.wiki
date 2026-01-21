@@ -26,5 +26,6 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 - Review unit testing and coverage
 - Communication standards, specifically timing
 - Regular meeting
+- Asynchronous decision making
 
 ### Outcomes ###
