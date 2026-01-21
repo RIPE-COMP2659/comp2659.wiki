@@ -51,7 +51,7 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 </details>
 
 
-## January 22 2026: Mock Release, Specifications, and Workflow ##
+## January 22 2026: Title Pending ##
 <details> <summary> Meeting information </summary>
 
 ### Prerequisite Information and Work ###
