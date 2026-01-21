@@ -51,3 +51,29 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 </details>
 
 ## January 18 2026: Mock Release, Specifications, and Workflow ##
+<details> <summary> Meeting information </summary>
+### Prerequisite Information and Work ###
+
+### Agenda ###
+
+### Parking Lot ###
+
+### Missed Items ###
+
+### Outcomes ###
+
+</details>
+
+## Template ##
+<details> <summary> Meeting information </summary>
+### Prerequisite Information and Work ###
+
+### Agenda ###
+
+### Parking Lot ###
+
+### Missed Items ###
+
+### Outcomes ###
+
+</details>c
