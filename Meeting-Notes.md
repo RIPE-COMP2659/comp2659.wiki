@@ -1,9 +1,13 @@
 # Meeting Notes #
 
+
 ## January 15 2026: Initial Workflow and Kickoff ##
 We went through our workflow and everyone seemed happy. Eduard requested Parker to make a GitHub quick reference for useful commands.
 
+
 ## January 16 2026: Mock Release, Specifications, and Workflow ##
+<details> <summary> Meeting information </summary>
+
 ### Prerequisite Information and Work ###
 - To be completed:
     - https://github.com/PkHutch/comp2659/issues/25
@@ -44,3 +48,6 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 - Riley to loosely take a peek at GitHub Projects and maybe set up Trello / Jira / Ticket board adjacent
 - Everyone is aligned and on board with processes
 - Not everyone needs to be involved with every decision, use Discord to keep people informed, and the expectation is that if people feel left out on decision making that they will speak up
+</details>
+
+## January 18 2026: Mock Release, Specifications, and Workflow ##
