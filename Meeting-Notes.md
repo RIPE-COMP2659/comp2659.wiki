@@ -15,6 +15,7 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 - Raise any questions of agenda items to be added
 
 ### Agenda ###
+- Quick warning and overview
 - Review the current state of the specifications and address any questions
     - Geo Dash vs Geometry Dash
 - Schedule next specification review, ideally for the following day (Wednesday) but potentially for Thursday if things are too tight
