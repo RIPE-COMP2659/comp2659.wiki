@@ -5,7 +5,7 @@
 We went through our workflow and everyone seemed happy. Eduard requested Parker to make a GitHub quick reference for useful commands.
 
 
-## January 16 2026: Mock Release, Specifications, and Workflow ##
+## January 20 2026: Mock Release, Specifications, and Workflow ##
 <details> <summary> Meeting information </summary>
 
 ### Prerequisite Information and Work ###
@@ -51,7 +51,7 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 </details>
 
 
-## January 18 2026: Mock Release, Specifications, and Workflow ##
+## January 22 2026: Mock Release, Specifications, and Workflow ##
 <details> <summary> Meeting information </summary>
 
 ### Prerequisite Information and Work ###
