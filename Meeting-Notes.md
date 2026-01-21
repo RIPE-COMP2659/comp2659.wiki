@@ -76,4 +76,4 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 
 ### Outcomes ###
 
-</details>c
+</details>
