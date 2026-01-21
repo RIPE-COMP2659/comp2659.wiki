@@ -28,4 +28,19 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 - Regular meeting
 - Asynchronous decision making
 
+### Parking Lot ###
+- 2 Player Mode: Riley brought it up, and Parker has some thoughts on different approaches, we will cover it with the review of https://github.com/PkHutch/comp2659/issues/24
+- Mock Releases: Parker needs to do some investigating due to a hiccup, no idea, to be covered at a future date
+- Who Writes Tests: TDD seemed to be a pass, but expectations on roles might be a worthwhile conversation
+
+### Missed Items ###
+- Role Assignment, as brought up by Riley in a private conversation with Parker
+- Expectations on communication, namely around the hours of availability
+
 ### Outcomes ###
+- We will do a weekly standup / regular meeting after class on Thursdays, ~11:30 AM
+- Parker will assign issues for Riley and Eduard
+- Issues to include due dates
+- Riley to loosely take a peek at GitHub Projects and maybe set up Trello / Jira / Ticket board adjacent
+- Everyone is aligned and on board with processes
+- Not everyone needs to be involved with every decision, use Discord to keep people informed, and the expectation is that if people feel left out on decision making that they will speak up
