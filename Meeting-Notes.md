@@ -25,5 +25,6 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 - Review .gitignore if the group would like
 - Review unit testing and coverage
 - Communication standards, specifically timing
+- Regular meeting
 
 ### Outcomes ###
