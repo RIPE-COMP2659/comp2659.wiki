@@ -51,7 +51,7 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 </details>
 
 
-## January 22 2026: Standup and Moderately ##
+## January 22 2026: Standup and Specifications ##
 <details> <summary> Meeting information </summary>
 
 ### Prerequisite Information and Work ###
@@ -78,6 +78,7 @@ N/A
     - We use the C68 compiler
     - 640*400 screen resolution
     - 1MB memory Atari
+- Parker and Isaac to meet with Paul to get a better idea of limitations
 
 </details>
 
