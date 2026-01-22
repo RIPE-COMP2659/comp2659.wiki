@@ -51,18 +51,33 @@ We went through our workflow and everyone seemed happy. Eduard requested Parker 
 </details>
 
 
-## January 22 2026: Title Pending ##
+## January 22 2026: Standup and Moderately ##
 <details> <summary> Meeting information </summary>
 
 ### Prerequisite Information and Work ###
+N/A
 
 ### Agenda ###
+N/A
 
 ### Parking Lot ###
+N/A
 
 ### Missed Items ###
+N/A
 
 ### Outcomes ###
+- 2-Player Implementation: Staggered players, one in front of the other.
+- Objects are stationary, the player is moving, the camera that follows the player is moving
+- Riley to play around with Projects
+- Parker to setup permissions so Riley can do that
+- Everyone is responsible for writing their own tests, the person reviewing the code is responsible for checking the other's tests, in a ~70/30 sort of manor
+- Parker to be assigned the role of "Scrum Master" / "Manager" in terms of breaking down and assigning tasks / running the conventional meetings
+- Confirmed with Nolan:
+    - Prototyping in C with libraries is a good idea
+    - We use the C68 compiler
+    - 640*400 screen resolution
+    - 1MB memory Atari
 
 </details>
 
