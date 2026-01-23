@@ -15,5 +15,5 @@
 - Careful on the calculations that are being done
 - Don't sink
 - 4 MB of memory
-- I think we want to do a priority queue, but we have the game crash if we can't hit the targe framerate? Maybe?
+- I think we want to do a priority queue, but we have the game crash if we can't hit the target framerate? Maybe?
 - Definitely want to abstract things like physics / drawing, decoupling is super important
